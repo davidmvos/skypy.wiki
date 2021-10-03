@@ -4,10 +4,10 @@ Have you ever wanted to connect to the Skyblock api via Python, but you weren't 
 # Getting started
 
 ## Installation
-~~Install the package via PyPi:~~
+Install the package via PyPi:
 
 ```bash 
-pip install skypy
+pip install skypy-api
 ```
 ## Your first code
 Then use this code:
