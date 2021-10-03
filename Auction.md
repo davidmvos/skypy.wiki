@@ -31,3 +31,9 @@ auctionapi.getAuctionByPlayerName("PLAYERNAME") # Replace the "PLAYERNAME" with 
 ```python
 print(auctionapi.getAuctionByPlayerName("Technoblade")) # This will return the auctions from the player Technoblade
 ```
+## getAuction
+Gets auction informations
+### Usage
+```python
+auctionapi.getAuction("AUCTIONID") # Replace "AUCTIONID" with the ID of your auction
+```
