@@ -13,8 +13,9 @@ pip install skypy-api
 Then use this code:
 ```python
 import skypy
-skypyapi = skypy.skypy()
+skypyapi = skypy.skypy("APIKEY") # You don't need to have an api key, but then, you can't use some modules...
 ```
+
 to create a basic skypy object.
 
 Now, the first Project.
