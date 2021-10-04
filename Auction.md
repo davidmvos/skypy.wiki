@@ -37,3 +37,11 @@ Gets auction informations
 ```python
 auctionapi.getAuction("AUCTIONID") # Replace "AUCTIONID" with the ID of your auction
 ```
+
+## getAuctions
+Gets all auctions and returns them in a JSON string.
+_This function don't needs an API key._
+### Example
+```python
+print(auctionapi.getAuctions())
+```
