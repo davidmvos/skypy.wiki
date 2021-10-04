@@ -1,4 +1,4 @@
-## Introducing
+# Introducing
 Have you ever wanted to connect to the Skyblock api via Python, but you weren't sure how? Well, this minimalistic framework helps you to connect to the Skyblock API. 
 
 # Getting started
