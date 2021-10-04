@@ -26,3 +26,13 @@ bazaarapi = skypyapi.bazaar()
 print(bazaarapi.fetchAllProducts())
 ```
 to get a list of all Bazaar items.
+
+## Function: getNews
+_(requires Authentication)_
+
+To get all Skyblock news, use this function.(This are the ingame news that you can find at your island NPC)
+### Example
+```python
+print(skypyapi.getNews())
+```
+
