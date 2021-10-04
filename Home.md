@@ -1,4 +1,4 @@
-# Introducing
+## Introducing
 Have you ever wanted to connect to the Skyblock api via Python, but you weren't sure how? Well, this minimalistic framework helps you to connect to the Skyblock API. 
 
 # Getting started
@@ -26,6 +26,9 @@ bazaarapi = skypyapi.bazaar()
 print(bazaarapi.fetchAllProducts())
 ```
 to get a list of all Bazaar items.
+
+# Basic Functions
+functions that don't have a class
 
 ## Function: getNews
 _(requires Authentication)_
