@@ -6,6 +6,7 @@ import skypy
 skypyapi = skypy.skypy("APIKEY") # Replace "APIKEY" with your api key. to get one of these, log into mc.hypixel.net and tye /api in chat.
 auctionapi = skypyapi.auction()
 ```
+This is the documentation for the auction class. The auction class is used tho get data like top bidders.
 ## Authentication
 You will need to have an API Key for these class. To get one, log into the Minecraft-Server `mc.hypixel.net` and run the `/api` command in chat. Copy the key, and you are good to go. 
 
