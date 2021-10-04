@@ -3,7 +3,8 @@
 _**NOTE:** We will use this code as basic code. If you want to ty these examples, just copypaste this before you try the example._
 ```python
 import skypy
-skypyapi = skypy.skypy("APIKEY") # Replace "APIKEY" with your api key. to get one of these, log into mc.hypixel.net and tye /api in chat.
+skypyapi = skypy.skypy("APIKEY") 
+# Replace "APIKEY" with your api key. to get one of these, log into mc.hypixel.net and tye /api in chat.
 auctionapi = skypyapi.auction()
 ```
 This is the documentation for the auction class. The auction class is used tho get data like top bidders.
