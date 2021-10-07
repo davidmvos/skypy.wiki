@@ -4,11 +4,13 @@ Have you ever wanted to connect to the Skyblock api via Python, but you weren't 
 # Getting started
 
 ## Installation
-Install the package via PyPi:
+Install the package via [PyPi](https://pypi.org):
 
 ```bash 
 pip install skypy-api
 ```
+### Verifying your download
+SHA-256 Hash: `5ab7731b59a66e26c7496fdd2a5edee875c3550046d608da174e17f2cd80fc3f`
 ## Your first code
 Then use this code:
 ```python
