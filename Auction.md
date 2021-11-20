@@ -47,3 +47,10 @@ _This function don't needs an API key._
 ```python
 print(auctionapi.getAuctions())
 ```
+## getEndedAuctions
+Gets all ended auctions.
+_This function don't needs an API key._
+### Example
+```python
+print(auctionapi.getEndedAuctions())
+```
