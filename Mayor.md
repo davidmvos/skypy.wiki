@@ -1,7 +1,8 @@
-# The Politics class
+# The Mayor class
+*Previously called politics*
 
 ## Introduction
-_**NOTE**: We will use this code as basic code. If you want to ty these examples, just copypaste this before you try the example._
+_**NOTE**: We will use this code as basic code. If you want to ty these examples, just copy and paste this before you try the example._
 ```python
 import skypy
 skypyapi = skypy.skypy()
