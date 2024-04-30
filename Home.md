@@ -9,6 +9,9 @@ Install the package via [PyPi](https://pypi.org):
 ```bash 
 pip install skypy-api
 ```
+## Getting an API key
+As a developer, you will need to get a personal API key or an API key for your app from the [Hypixel developer dashboard](https://developer.hypixel.net/).
+
 ## Your first code
 Use this code:
 ```python
