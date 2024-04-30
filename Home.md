@@ -1,5 +1,5 @@
-# Introducing
-Have you ever wanted to connect to the Skyblock api via Python, but you weren't sure how? This minimalistic and well-documentated framework helps you to connect to the Skyblock API. 
+# Introduction
+Have you ever wanted to connect to the Skyblock api via Python, but you weren't sure how? This well-documentated framework written in Python helps you to connect to the Skyblock API. 
 
 # Getting started
 
@@ -10,15 +10,14 @@ Install the package via [PyPi](https://pypi.org):
 pip install skypy-api
 ```
 ## Your first code
-Then use this code:
+Use this code:
 ```python
 import skypy
-skypyapi = skypy.skypy("APIKEY") # You don't need to have an api key, but then, you can't use some modules...
+skypyapi = skypy.skypy("APIKEY")
 ```
+to create a basic skypy object. This object is important as it is the base for everything else in this module.
 
-to create a basic skypy object.
-
-Now, the first Project.
+Now, let's move on to your first project.
 **Add** this to the bottom of the code above
 
 ```python
