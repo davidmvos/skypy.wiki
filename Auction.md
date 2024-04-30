@@ -1,15 +1,14 @@
 # The Auction class
-## Introducing
+## Introduction
 _**NOTE:** We will use this code as basic code. If you want to ty these examples, just copypaste this before you try the example._
 ```python
 import skypy
 skypyapi = skypy.skypy("APIKEY") 
-# Replace "APIKEY" with your api key. to get one of these, log into mc.hypixel.net and tye /api in chat.
 auctionapi = skypyapi.auction()
 ```
 This is the documentation for the auction class. The auction class is used tho get data like top bidders.
 ## Authentication
-You will need to have an API Key for these class. To get one, log into the Minecraft-Server `mc.hypixel.net` and run the `/api` command in chat. Copy the key, and you are good to go. 
+You will need to have an API Key for these class. See [here](https://github.com/FuchsCrafter/skypy/wiki#getting-an-api-key) for more info.
 
 The Module will automaticly check the key.
 # Functions
